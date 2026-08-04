@@ -1,26 +1,32 @@
 *{
   margin: 0;
   padding: 0;
+  /* border: 2px solid white; */
 }
 
 body{
-  background-color: rgb(28, 32, 111);
+  background-color: rgb(12, 33, 25);
   height: 100vh;
   display: flex;
   color: white;
   flex-direction: column;
   justify-content: center;
+  display:flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .content{
   width: 350px;
-  margin-left: 40px;
+  border: 2px solid rgb(0, 168, 0);
+  padding: 30px;
+  box-shadow: 0px 0px 30px 8px rgb(12, 33, 0);
+  border-radius: 16px;
 }
 
 .title , .green-title{
   font-size: 30px;
   margin-bottom: 6px;
-  /* font-weight: bold; */
   letter-spacing: 1px;
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
@@ -30,6 +36,7 @@ body{
   text-decoration: underline;
   text-underline-offset: 12px;
 }
+
 #password-holder{
   background-color: white;
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -40,11 +47,72 @@ body{
   margin-bottom:18px;
 }
 
+#password-holder:hover{
+  color:black;
+}
+
 #generate{
   background-color: rgb(0, 159, 0);
-  color:white;
+  color: rgb(9, 9, 9);
+  /* color:white; */
+  border-radius: 8px;
   border:none;
   padding: 12px;
-  font-size: 10px;
+  font-size: 20px;
+  font-weight: bold;
   letter-spacing: 1px;
+  margin-top:18px;
 }
+
+#generate:active{
+  transform: scale(1.05);
+  background-color: rgb(0, 196, 0)  
+}
+
+.customize{
+  display: flex;
+  flex-direction: column;
+  margin:18px 0px;
+}
+
+.customize div label {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.customize div {
+  margin:5px;
+}
+
+.customize div input {
+  margin-right:5px;
+}
+
+.range{
+  display:flex;
+  justify-content: space-between;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+  margin: 10px 0px;
+  align-items: center;
+}
+
+.range p {
+  color: rgb(0, 168, 0);
+  padding: 6px;
+  border-radius: 16px;
+  text-align: center;
+  width: 23px;
+  background-color: rgb(12, 33, 25);
+}
+
+#length {
+  width: 100%;
+}
+
+.length-style{
+  background-color: rgb(0, 51, 32);
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+

@@ -14,27 +14,41 @@
         <h1 class="green-title">Random Password</h1>
       </h1>
       <p id="password-holder">Password</p>
-      <button id="generate" onclick="generatePass()">Generate Password</button>
-      <p class="condition">My Password Has:</p>
-      <input
+      <div class="length-style">
+        <div class="range">
+          <span>Character Length</span>
+          <p id="input-value">8</p>
+        </div>
+              
+        <input
         type="range"
-        id="length"
-        min="4"
-        max="20"
-        step="1"
-        value="8"
-        oninput="updateDisplay()"
-      />
-      <span>Character Length</span>
-      <p id="input-value">8</p>
-      <input type="checkbox" name="password" id="upper-case" />
-      <label for="upper-case">Uppercase Letters </label>
-      <input type="checkbox" name="password" id="lower-case" />
-      <label for="lower-case">Lowercase Letters</label>
-      <input type="checkbox" name="password" id="numbers" />
-      <label for="numbers">Numbers</label>
-      <input type="checkbox" name="password" id="symbols" />
-      <label for="symbols">Symbols</label>
+          id="length"
+          min="4"
+          max="20"
+          step="1"
+          value="8"
+          oninput="updateDisplay()"
+        />
+      </div>
+      <div class="customize">
+        <div class="upper-case">
+          <input type="checkbox" name="password" id="upper-case" />
+          <label for="upper-case">Uppercase Letters </label>
+        </div>
+        <div class="lower-case">
+          <input type="checkbox" name="password" id="lower-case" />
+          <label for="lower-case">Lowercase Letters</label>
+        </div>
+        <div class="number">
+          <input type="checkbox" name="password" id="numbers" />
+          <label for="numbers">Numbers</label>
+        </div>
+        <div class="symbols">
+          <input type="checkbox" name="password" id="symbols" />
+          <label for="symbols">Symbols</label>
+        </div>
+        <button id="generate" onclick="generatePass()">Generate Password</button>
+      </div>
       <script src="script.js"></script>
     </div>
   </body>
