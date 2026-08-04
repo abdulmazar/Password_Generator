@@ -13,9 +13,8 @@ let character = [
 ]
 
 let passwordHolder = document.getElementById("password-holder")
-let password =""
-let selectedList=[];
-
+let password
+let selectedList = []
 function conditions(){
   condition.upperCase.checked && selectedList.push(character[0])
   condition.lowerCase.checked && selectedList.push( character[1])
@@ -29,19 +28,24 @@ function updateDisplay(){
 }
 
 function generatePass(){
+  selectedList=[];
+  password="";
   let passLength = document.getElementById("length").value;
   conditions()
-  
   if (selectedList.length != 0) {
     for (let i = 0; i < parseInt(passLength) ; i++){
       let randomIndex1 = Math.floor(Math.random()* selectedList.length)
       let randomIndex2 = Math.floor(Math.random()* selectedList[randomIndex1].length)
       password += selectedList[randomIndex1][randomIndex2]}
-  }else {
-    password = "Please Select any One box"
+    }else {
+      password = "Please Select any One box"
+    }
+    
+    passwordHolder.textContent = password
   }
-
-  passwordHolder.textContent = password
-  password=""
-  selectedList=[]
+  
+function copytoClip(){
+  navigator.clipboard.writeText(password)
+  alert("Password Copied!")
 }
+
