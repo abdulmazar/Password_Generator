@@ -38,17 +38,30 @@ body{
 }
 
 #password-holder{
-  background-color: white;
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   color: gray;
+  width: 100%;
   font-size: 16px;
-  padding: 12px;
-  margin-top:28px;
-  margin-bottom:18px;
 }
 
-#password-holder:hover{
+.pass-display{
+  margin-top:28px;
+  margin-bottom:18px;
+  padding: 6px 12px;
+  background-color: white; 
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pass-display:hover #password-holder{
   color:black;
+}
+
+#copy-button{
+  padding: 0px;
+  background-color: white;
+  border:none;
 }
 
 #generate{
