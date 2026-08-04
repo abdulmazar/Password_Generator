@@ -45,7 +45,9 @@ function generatePass(){
   }
   
 function copytoClip(){
-  navigator.clipboard.writeText(password)
-  alert("Password Copied!")
+  if (selectedList.length!=0 ){
+    navigator.clipboard.writeText(passwordHolder.textContent)
+    alert("Password Copied!")
+  }
 }
 
