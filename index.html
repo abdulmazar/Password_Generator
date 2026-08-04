@@ -9,16 +9,32 @@
   </head>
   <body>
     <div class="content">
-      <h1 class="title">Generate a 
+      <h1 class="title">
+        Generate a
         <h1 class="green-title">Random Password</h1>
       </h1>
       <p id="password-holder">Password</p>
       <button id="generate" onclick="generatePass()">Generate Password</button>
-      <p class="condition">My Password Has: </p>
-      <input type="checkbox" name="password" id="upper-case"> <label for="upper-case">Upper Case</label>
-      <input type="checkbox" name="password" id="lower-case"> <label for="lower-case">Lower Case</label>
-      <input type="checkbox" name="password" id="numbers"> <label for="numbers">Numbers</label>
-      <input type="checkbox" name="password" id="symbols"> <label for="symbols">Symbols</label>
+      <p class="condition">My Password Has:</p>
+      <input
+        type="range"
+        id="length"
+        min="4"
+        max="20"
+        step="1"
+        value="8"
+        oninput="updateDisplay()"
+      />
+      <span>Character Length</span>
+      <p id="input-value">8</p>
+      <input type="checkbox" name="password" id="upper-case" />
+      <label for="upper-case">Uppercase Letters </label>
+      <input type="checkbox" name="password" id="lower-case" />
+      <label for="lower-case">Lowercase Letters</label>
+      <input type="checkbox" name="password" id="numbers" />
+      <label for="numbers">Numbers</label>
+      <input type="checkbox" name="password" id="symbols" />
+      <label for="symbols">Symbols</label>
       <script src="script.js"></script>
     </div>
   </body>
